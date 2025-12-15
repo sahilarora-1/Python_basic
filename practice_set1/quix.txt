@@ -1,0 +1,7 @@
+Python code must end with ;==false
+the # symbol is used for comments in python==True
+"123" and 123 are same in python==False
+The * operator is used for multiplication== True
+\n creates a new linw==True
+Variables in python can strat with number=false
+int("10")+5 gives 15==True
